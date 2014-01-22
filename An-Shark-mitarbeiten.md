@@ -28,7 +28,7 @@ Klicken Sie jetzt auf der rechten Seite auf "Clone in Desktop" und bestätigen S
 GitHub for Windows sollte nun mit dem Herunterladen der Quelldateien von SharkFW beginnen.
 
 ### TortoiseGit
-An dieser Stelle sei an den Blog von Jan Teriete verwiesen, der eine sehr genaue Anleitung zum Einrichten von TortoiseGit in Verbindung mit GitHub beinhaltet.
+An dieser Stelle sei an den Blog von Jan Teriete verwiesen. Jan Teriete hat dort eine sehr gute Anleitung zum Einrichten von TortoiseGit in Verbindung mit GitHub veröffentlicht.
 
 http://blog-das-oertchen.de/archive/201103/git-windows-7-tortoisegit-und-github
 
