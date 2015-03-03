@@ -7,7 +7,8 @@ We are going to implement import tools for data from the well-known huge central
 
 # Facebook
 <ul>
-<li><a href="https://developers.facebook.com/tools-and-support/"> Developer documentation</li>
+<li><a href="https://developers.facebook.com/tools-and-support/">Developer documentation</li>
+<li><a href="https://developers.facebook.com/docs/graph-api">Graph API</li>
 </ul>
 
 # Twitter
