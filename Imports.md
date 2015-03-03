@@ -6,6 +6,9 @@ We are going to implement import tools for data from the well-known huge central
 </ul>
 
 # Facebook
+<ul>
+<li><a href="https://developers.facebook.com/tools-and-support/"> Developer documentation</li>
+</ul>
 
 # Twitter
 <ul>
