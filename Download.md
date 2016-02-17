@@ -1,1 +1,0 @@
-SharkFW is written in Java. It is just a single jar file. Have look at our [download page](http://www.sharksystem.net/get_sdk.html).
