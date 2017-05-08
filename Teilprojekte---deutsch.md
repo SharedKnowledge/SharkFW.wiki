@@ -1,13 +1,11 @@
 ## ASIP Implementierung (Februar / März)
 (j4rvis, thsc42)
 ASIP Implementieren und Testen (j4rvis, thsc42)
-Wrapper bauen für Rückwärtskompatibilität (thsc42)
-JavaScript - Implementierung (März)
-Xamarin - Implementierung (März)
+Wrapper bauen für Rückwärtskompatibilität (thsc42
 -> Ende Februar
 
 ## Wifi-Direct-Stub (März)
-(j4arvis)
+(j4rvis)
 ->
 
 ## Filesystem-KB
